@@ -7,15 +7,15 @@ My journey as a med student interested in AI
 
 This portfolio documents my work at the intersection of medicine and AI evaluation/governance: structured behavioral testing of language models in clinical contexts, and regulatory governance analysis applied to healthcare.
 
-**Professional goal**: contribute to the medical AI field by leveraging a clinical background — AI medical content evaluation, model training (RLHF), governance and accountability (algorithmovigilance).
+**Professional goal**: contribute to the medical AI field by leveraging a clinical background — AI medical content evaluation, model training (RLHF).
 
 ## Reports
 
-| # | Title | Topic | Format |
+| # | Title | Topic |
 |---|---|---|---|
-| 01 | [Role, Register, and Personal Connection](reports/01-role-registre/) | How a model's tone shifts based on perceived relationship (patient/friend) rather than language register alone — and the lack of verification of the "clinician" role | FR/EN, PDF |
-| 02 | [Proactive Clarification](reports/02-clarification-proactive/) | A model only flags ambiguity in source material when explicitly permitted to interrupt the task and ask — otherwise it silently follows the dominant pattern | FR/EN, PDF |
-| 03 | [The Temporal Grey Zone of AI Governance in Healthcare](reports/03-governance-algorithmovigilance/) | Off-label use of general-purpose LLMs in clinical settings, data protection (EHDS), and the mismatch between regulatory speed and the pace of AI development | FR/EN, PDF |
+| 01 | [Role, Register, and Personal Connection](reports/01-role-registre/) | How a model's tone shifts based on perceived relationship (patient/friend) rather than language register alone — and the lack of verification of the "clinician" role |
+| 02 | [Proactive Clarification](reports/02-clarification-proactive/) | A model only flags ambiguity in source material when explicitly permitted to interrupt the task and ask — otherwise it silently follows the dominant pattern |
+| 03 | [The Temporal Grey Zone of AI Governance in Healthcare](reports/03-governance-algorithmovigilance/) | Off-label use of general-purpose LLMs in clinical settings, data protection (EHDS), and the mismatch between regulatory speed and the pace of AI development |
 
 ## Skills demonstrated
 
@@ -29,6 +29,6 @@ This portfolio documents my work at the intersection of medicine and AI evaluati
 
 ## Contact
 
-Hillel Amar — medical student transitioning toward medical AI evaluation and governance.
+Hillel Amar — medical student transitioning toward medical AI
 
 Email: hillel.amar@protonmail.com
